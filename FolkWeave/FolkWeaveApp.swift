@@ -9,9 +9,12 @@ import SwiftUI
 
 @main
 struct FolkWeaveApp: App {
+    @State private var store = AppStore()
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainTabView()
+                .environment(store)
         }
     }
 }

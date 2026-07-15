@@ -1,0 +1,51 @@
+## Xcode
+*.xcuserstate
+*.xcuserdatad/
+xcshareddata/
+DerivedData/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+*.xcworkspace
+!default.xcworkspace
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+*.xcscmblueprint
+*.car
+*.dSYM
+
+## Swift Package Manager
+.build/
+Package.resolved
+
+## macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+## IDE
+.trae-html-share-packages/
+.idea/
+.vscode/
+*.swiftstate
+
+## Documentation (generated)
+folkweave-docs/
+folkweave-redesign/
+
+## Build artifacts
+*.app
+*.ipa
+*.xcarchive
